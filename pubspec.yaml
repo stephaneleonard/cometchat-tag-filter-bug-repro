@@ -1,0 +1,30 @@
+name: cometchat_tag_filter_repro
+description: Minimum reproducible case for CometChat UI Kit group-tag filter bug.
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.0"
+
+dependencies:
+  cometchat_chat_uikit: 6.0.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^10.1.0
+
+# These overrides mirror the ones in our production app
+# (trustup_marketplace_mobile/pubspec.yaml). They force higher versions than
+# `cometchat_chat_uikit` declares in its peer constraints so the bug repros
+# against the same resolved tree we hit in production.
+dependency_overrides:
+  connectivity_plus: ^7.0.0
+  flutter_secure_storage: ^10.0.0
+  permission_handler: ^12.0.1
+
+flutter:
+  uses-material-design: true
