@@ -101,18 +101,18 @@ packages:
     dependency: "direct main"
     description:
       name: cometchat_chat_uikit
-      sha256: "1187a034ee4b6a96f04093aaf26b90738d479591b084d0a9b53f7b4a6543f267"
+      sha256: c163704c98e11cab734c97cf80cb91476791463a71b6feb76e13ad1e965d783c
       url: "https://pub.dev"
     source: hosted
-    version: "6.0.0"
+    version: "6.0.1"
   cometchat_sdk:
     dependency: transitive
     description:
       name: cometchat_sdk
-      sha256: "3e26ea56eb9e102381eb8204985d763c1bffbf8377f7e8a8493e7ad652b70642"
+      sha256: "12239ed9b4675c7d26544aba3140ce95560f481b7663069f77210192cc854ab9"
       url: "https://pub.dev"
     source: hosted
-    version: "5.0.0"
+    version: "5.0.1"
   connectivity_plus:
     dependency: "direct overridden"
     description:
@@ -577,10 +577,10 @@ packages:
     dependency: transitive
     description:
       name: meta
-      sha256: "23f08335362185a5ea2ad3a4e597f1375e78bce8a040df5c600c8d3552ef2394"
+      sha256: "1741988757a65eb6b36abe716829688cf01910bbf91c34354ff7ec1c3de2b349"
       url: "https://pub.dev"
     source: hosted
-    version: "1.17.0"
+    version: "1.18.0"
   mime:
     dependency: transitive
     description:
@@ -990,10 +990,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "8161c84903fd860b26bfdefb7963b3f0b68fee7adea0f59ef805ecca346f0c7a"
+      sha256: "949a932224383300f01be9221c39180316445ecb8e7547f70a41a35bf421fb9e"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.10"
+    version: "0.7.11"
   tuple:
     dependency: transitive
     description:
