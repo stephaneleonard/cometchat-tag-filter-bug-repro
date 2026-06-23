@@ -93,26 +93,34 @@ packages:
     dependency: transitive
     description:
       name: cometchat_calls_sdk
-      sha256: "2378ccc53d9aee4c4f17ecf324e09fc831ab95aaf71f8137dea51a2cb8f9a0c3"
+      sha256: "5800092c6a0f37869a99f79038a515dcbdacfa6c906513fd7632896a12f10868"
       url: "https://pub.dev"
     source: hosted
-    version: "5.0.2"
+    version: "5.0.3"
+  cometchat_cards:
+    dependency: transitive
+    description:
+      name: cometchat_cards
+      sha256: "2ba5f2f9bea4ff7ea8b6258726a363bce7fec6066e9ef7f719d31818d3dad8e5"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   cometchat_chat_uikit:
     dependency: "direct main"
     description:
       name: cometchat_chat_uikit
-      sha256: "1187a034ee4b6a96f04093aaf26b90738d479591b084d0a9b53f7b4a6543f267"
+      sha256: c87619377c94294c5373155792aa754eb53e746b64664e2d85d0c4cbcb3c79f3
       url: "https://pub.dev"
     source: hosted
-    version: "6.0.0"
+    version: "6.0.4"
   cometchat_sdk:
     dependency: transitive
     description:
       name: cometchat_sdk
-      sha256: "3e26ea56eb9e102381eb8204985d763c1bffbf8377f7e8a8493e7ad652b70642"
+      sha256: "89a5ace6cc88a0bab5e20fe02ff0dc3f7aa5044a7732ce526425a9d7bdbe465c"
       url: "https://pub.dev"
     source: hosted
-    version: "5.0.0"
+    version: "5.0.5"
   connectivity_plus:
     dependency: "direct overridden"
     description:
@@ -577,10 +585,10 @@ packages:
     dependency: transitive
     description:
       name: meta
-      sha256: "23f08335362185a5ea2ad3a4e597f1375e78bce8a040df5c600c8d3552ef2394"
+      sha256: "1741988757a65eb6b36abe716829688cf01910bbf91c34354ff7ec1c3de2b349"
       url: "https://pub.dev"
     source: hosted
-    version: "1.17.0"
+    version: "1.18.0"
   mime:
     dependency: transitive
     description:
@@ -877,6 +885,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.4.1"
+  shimmer:
+    dependency: transitive
+    description:
+      name: shimmer
+      sha256: "5f88c883a22e9f9f299e5ba0e4f7e6054857224976a5d9f839d4ebdc94a14ac9"
+      url: "https://pub.dev"
+    source: hosted
+    version: "3.0.0"
   sky_engine:
     dependency: transitive
     description: flutter
@@ -990,10 +1006,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "8161c84903fd860b26bfdefb7963b3f0b68fee7adea0f59ef805ecca346f0c7a"
+      sha256: "949a932224383300f01be9221c39180316445ecb8e7547f70a41a35bf421fb9e"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.10"
+    version: "0.7.11"
   tuple:
     dependency: transitive
     description:
